@@ -1,0 +1,19 @@
+# Gradle and Android Studio generated files
+.gradle/
+.kotlin/
+**/build/
+.idea/
+local.properties
+*.iml
+*.apk
+*.aab
+
+# Local profiler dumps and memory snapshots
+*.asdb
+*.heapprofd
+*.hprof
+*.trace
+
+# Local OS and editor files
+.DS_Store
+Thumbs.db

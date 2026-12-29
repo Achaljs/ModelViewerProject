@@ -1,1 +1,0 @@
-com.infusory.modelviewer:string/lib_name = 0x7f010000

@@ -1,2 +1,0 @@
-com.infusory.modelviewer
-string lib_name

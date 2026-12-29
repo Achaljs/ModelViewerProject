@@ -1,0 +1,9 @@
+com.infusory.modelviewer.app-filament-android-1.68.5-0 C:\Users\Achal\.gradle\caches\9.3.0\transforms\9b3335ec5737835b10731b310c0dda0f\workspace\transformed\filament-android-1.68.5\res
+com.infusory.modelviewer.app-pngs-1 C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\build\generated\res\pngs\release
+com.infusory.modelviewer.app-resValues-2 C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\build\generated\res\resValues\release
+com.infusory.modelviewer.app-updated_navigation_xml-3 C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\build\generated\updated_navigation_xml\release
+com.infusory.modelviewer.app-packageReleaseResources-4 C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.infusory.modelviewer.app-packageReleaseResources-5 C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.infusory.modelviewer.app-release-6 C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.infusory.modelviewer.app-main-7 C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\res
+com.infusory.modelviewer.app-release-8 C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\release\res

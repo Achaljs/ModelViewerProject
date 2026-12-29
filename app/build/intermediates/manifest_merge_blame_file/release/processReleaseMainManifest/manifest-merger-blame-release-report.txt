@@ -1,0 +1,39 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.infusory.modelviewer"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:70-445
+12        android:extractNativeLibs="false"
+13        android:label="Model Studio"
+13-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:147-175
+14        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+14-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:83-146
+15        <activity
+15-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:176-431
+16            android:name="com.infusory.modelviewer.MainActivity"
+16-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:186-214
+17            android:exported="true"
+17-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:255-278
+18            android:screenOrientation="unspecified" >
+18-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:215-254
+19            <intent-filter>
+19-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:279-420
+20                <action android:name="android.intent.action.MAIN" />
+20-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:294-345
+20-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:302-343
+21
+22                <category android:name="android.intent.category.LAUNCHER" />
+22-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:345-404
+22-->C:\Users\Achal\Documents\Codex\2026-12-28\i-got-a-task-from-a\outputs\android-model-viewer\app\src\main\AndroidManifest.xml:1:355-402
+23            </intent-filter>
+24        </activity>
+25    </application>
+26
+27</manifest>
